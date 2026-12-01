@@ -1,0 +1,50 @@
+He leído la política de uso de IA de la asignatura.
+
+# Declaración de uso de IA · Lab 2 · E020
+
+## Entrada 1
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      ayudame con esto siendo mi tutor y ayudandome a aprender.
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Parte 0 y Parte A (pasos A.1 a A.7)
+- **Propósito (para qué lo necesitaba):** Te pedí ayuda para guiarme a enseñarme las órdenes que pone en el PDF.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Como tutor me explicaste cada paso con analogías para entenderlo.
+- **Evidencia de ejecución:** no aplica
+
+## Entrada 2
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      el revisor peude ser cualquiera no ? de mis compañeros
+
+      te he pasdo yo todos los archivos donde pone que el estudiante e020 tiene revisor ?
+
+      o jesus fernandez?
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Paso A.4 (invitar al revisor) y Paso A.7 (código de clase)
+- **Propósito (para qué lo necesitaba):** Porque está especificado en las primeras páginas que debemos tener un revisor, pero no aparece; se le ha colado al profesor.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Que necesito un revisor.
+- **Evidencia de ejecución:** no aplica
+
+<!--
+Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
+numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
+Los siete campos son obligatorios; si fue solo como tutor o para la ortografía, escribid
+«no aplica» en «Código recibido» y en «Evidencia de ejecución».
+
+## Entrada N
+
+- **Herramienta:**
+- **Prompt (literal, copiado tal cual):**
+- **Código recibido (el fragmento, o la ruta del archivo donde está):**
+- **Dónde lo usé (parte, archivo o pregunta):**
+- **Propósito (para qué lo necesitaba):**
+- **Qué hace (con mis palabras; línea a línea si es corto):**
+- **Evidencia de ejecución:**
+-->
