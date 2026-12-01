@@ -124,6 +124,53 @@ He escogido crítica: no requiere autenticación y es sencillo de explotar. Tene
 
 ## Sesión 2 (Partes D a F)
 
+### Parte D
+
+Me costó explicar la decisión con mis propias palabras sin tirar de IA, y lo resolví bajándolo a cosas sencillas del día a día hasta que me sonó natural.
+
+### E.2 · La cita de las 10:15
+
+✎ ¿Es lo que esperaríais en una clínica?
+
+No es lo que esperarías en una clínica real, porque si la doctora ya está ocupada atendiendo a alguien hasta las 10:45 no puede atender a otro paciente a las 10:15. No lo corregimos ahora y solo lo fijamos tal cual está porque primero queremos tener la red de pruebas lista para no romper cosas sin querer; ya se arreglará cuando toque cambiar el código con calma.
+
+### E.3 · Horario: partición de equivalencia y valores límite
+
+✎ Clases de equivalencia y representantes
+
+Si pides cita antes de abrir, por ejemplo a las 07:30 en un día laborable, no es válida. Si la pides dentro del horario y en múltiplo de 15 minutos, como a las 10:00 entre semana, sí es válida. Si pasas del último inicio permitido, por ejemplo a las 20:00, no es válida. Tampoco vale si los minutos no van de 15 en 15, como a las 10:05, ni si eliges sábado o domingo, como un sábado a las 10:00.
+
+| Clase de equivalencia de la hora de inicio | ¿Válida o no válida? | Representante elegido |
+|---|---|---|
+| Antes de la apertura | No válida | 07:30 (día laborable) |
+| Dentro del horario, en múltiplos de 15 minutos | Válida | 10:00 (entre semana) |
+| Después del último inicio permitido | No válida | 20:00 |
+| Minuto que no es múltiplo de 15 | No válida | 10:05 |
+| Sábado o domingo | No válida | Sábado a las 10:00 |
+
+✎ Valores límite
+
+En los bordes cada 15 minutos, si miramos la apertura a las 08:00, las 07:45 quedan justo debajo y no valen, las 08:00 están en el límite y sí valen, y las 08:15 quedan justo encima y también valen. En el último inicio a las 19:30, las 19:15 quedan justo debajo y valen, las 19:30 están en el límite y valen, y las 19:45 quedan justo encima y ya no valen.
+
+| Límite | Valor justo debajo | Valor en el límite | Valor justo encima |
+|---|---|---|---|
+| Apertura (08:00), con paso de 15 min | 07:45 (no vale) | 08:00 (vale) | 08:15 (vale) |
+| Último inicio (19:30), con paso de 15 min | 19:15 (vale) | 19:30 (vale) | 19:45 (no vale) |
+
+✎ Cardiología a las 19:30: ¿a qué hora termina? ¿Lo acepta la API?
+
+La cita termina a las 20:15. Si la clínica cierra a las 19:30 no tiene mucho sentido, porque al profesional le toca quedarse fuera de hora y el paciente se arriesga a quedarse sin atención tranquila o a que le cierren encima.
+
+### E.4 · La regla de las 24 horas
+
+Porque depende de la hora o el día en que lances la prueba: si la pasas un viernes o a las 20:00, el tiempo que falta hasta la cita de mañana cambia y puede cruzar fines de semana o quedar a menos o más de 24 horas según el reloj, haciendo que a veces pase y a veces falle.
+
+### E.5 · Inyección SQL: primero en rojo, después en verde
+
+✎ ¿Por qué primero la prueba en rojo y después el arreglo?
+
+Porque así tenemos trazabilidad y aprendemos cómo arreglar el error.
+
 ## Sesión 3 (Partes G y H)
 
 ## Sesión 4 (Partes I y J)
