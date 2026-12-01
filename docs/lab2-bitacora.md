@@ -70,6 +70,58 @@ Si hace nuestros commits, entonces es menos 35 % o 3 puntos, pero si lo utilizam
 
 3 flechas rojas: base de datos, SMTP y reloj. Sin Docker no se puede probar porque falla la conexión.
 
+
+### C.1 · Línea base de SonarQube Cloud
+
+| Medida | Valor | Qué me dice |
+|---|---|---|
+| Lines of Code | 622 | Es un proyecto pequeño. |
+| Maintainability rating y número de issues | A · 27 issues en total (0 de mantenibilidad) | Mantenibilidad A. |
+| Technical Debt | 36 min | Poca deuda. |
+| Technical Debt Ratio | 0,2 % | Poca deuda respecto al tamaño. |
+| Security issues y Security Hotspots | 9 issues (seguridad E) · 0 hotspots | Seguridad mala. |
+| Duplications | 0,0 % | No hay código repetido. |
+
+### C.2 · Ruff y complejidad ciclomática
+
+`ruff check src --select C901 --config 'lint.mccabe.max-complexity=1' --output-format concise`
+
+```
+src/citas_api/servicio_citas.py:40:9: C901 `crear_tablas` is too complex (3 > 1)
+src/citas_api/servicio_citas.py:67:9: C901 `reservar` is too complex (13 > 1)
+src/citas_api/servicio_citas.py:143:9: C901 `cancelar` is too complex (5 > 1)
+src/citas_api/servicio_citas.py:176:9: C901 `historial` is too complex (2 > 1)
+```
+
+✎ Vuestro cálculo de V(G) para `cancelar`, el valor de Ruff para `reservar` y qué umbral de V(G) propondríais para el código nuevo (y por qué)
+
+`cancelar`: 4 if, V(G) = 5. Sin controlar el reloj: 3, la 1, la 2 y la 5. `reservar`: 13. Umbral: 10, porque con más de 10 hay demasiados caminos que probar.
+
+### C.3 · Hotspots y bus factor
+
+| Archivo | Cambios (commits) | Suma de V(G) de sus funciones | Cambios × V(G) |
+|---|---|---|---|
+| src/citas_api/servicio_citas.py | 10 | 24 | 240 |
+| src/citas_api/main.py | 3 | 5 | 15 |
+
+✎ ¿Qué archivo es el hotspot y por cuánto? ¿Qué porcentaje de sus cambios hizo una sola persona y qué riesgo supone (bus factor, Tema 2, §2.2, págs. 38 y 39)? ¿Cuántos de los 15 mensajes de commit siguen Conventional Commits?
+
+servicio_citas.py, 16 veces más. 80 % Marta; el riesgo es que si se va nadie sabe tocar el código. 4 de 15.
+
+### C.4 · Ratio de deuda técnica
+
+Ratio = 36 min / (30 min/línea × 622 líneas) = 36 / 18660 = 0,19 % → A
+
+✎ ¿Refleja la calificación el miedo del equipo a tocar este código?
+
+No refleja el miedo del equipo. La calificación A de SonarQube solo mide el tiempo estimado para corregir code smells (mantenibilidad superficial) frente al tamaño total del código.
+
+### C.5 · Inyección SQL en el historial
+
+✎ ¿Qué severidad le habéis asignado y por qué? Según el plan de ReservaSalud (Tema 3, §3.8.4, pág. 155: crítica 48 h · alta 7 días), ¿de cuánto tiempo disponéis para corregirla? ¿La detectó SonarQube en C.1, y cómo la clasificó?
+
+He escogido crítica: no requiere autenticación y es sencillo de explotar. Tenemos 48 horas. SonarQube la pone como bloqueante.
+
 ## Sesión 2 (Partes D a F)
 
 ## Sesión 3 (Partes G y H)
