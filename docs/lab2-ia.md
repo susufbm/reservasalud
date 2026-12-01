@@ -32,6 +32,27 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Que necesito un revisor.
 - **Evidencia de ejecución:** no aplica
 
+## Entrada 3
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      no funciona el navegador
+
+      que debo de hacer dentro de la pagina esta
+
+      pásame el código de cancelar
+
+      pasame los dos codigos el de reservar y el de cancelar
+
+      pasame los tres json para probar
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Parte B (pasos B.2 y B.3)
+- **Propósito (para qué lo necesitaba):** Me ayudaste a probar la API.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste a probar la API.
+- **Evidencia de ejecución:** no aplica
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
