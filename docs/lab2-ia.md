@@ -68,6 +68,36 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste a encontrar los datos de SonarQube.
 - **Evidencia de ejecución:** no aplica
 
+## Entrada 5
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      Seguir con la D
+
+      cuantas partes son ?
+
+      vaamos
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Parte D (pasos D.1 a D.4)
+- **Propósito (para qué lo necesitaba):** Me ayudé para seguir aprendiendo en forma de tutor, como antes.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudé para seguir aprendiendo en forma de tutor, como antes.
+- **Evidencia de ejecución:** no aplica
+
+## Entrada 6
+
+- **Herramienta:** ChatGPT
+- **Prompt (literal, copiado tal cual):**
+
+      mejoramelo
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Paso D.3 (docs/adr/0001-arquitectura-hexagonal.md). Ese texto no se usó: el ADR final está reescrito con mis palabras.
+- **Propósito (para qué lo necesitaba):** Lo usé para ayudarme en el maquillaje de un texto.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Lo usé para ayudarme en el maquillaje de un texto.
+- **Evidencia de ejecución:** no aplica
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
