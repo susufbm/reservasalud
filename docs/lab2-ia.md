@@ -53,6 +53,21 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste a probar la API.
 - **Evidencia de ejecución:** no aplica
 
+## Entrada 4
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      donde esta lo de sonar
+
+      de sonarqube que quieres
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Parte C (pasos C.1 a C.5)
+- **Propósito (para qué lo necesitaba):** Encontrar los datos de SonarQube.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste a encontrar los datos de SonarQube.
+- **Evidencia de ejecución:** no aplica
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
