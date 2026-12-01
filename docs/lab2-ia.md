@@ -98,6 +98,30 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Lo usé para ayudarme en el maquillaje de un texto.
 - **Evidencia de ejecución:** no aplica
 
+## Entrada 7
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      vamos con la siguiente
+
+      eso hazlo tu
+
+      hazlo tu ayudame como mi tutor y yo lo subo
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** la consulta corregida de `historial` en `src/citas_api/servicio_citas.py`:
+
+      text(
+          "SELECT id, profesional_id, especialidad, inicio, fin, estado FROM citas"
+          " WHERE telefono = :t ORDER BY inicio"
+      ),
+      {"t": tel},
+
+- **Dónde lo usé (parte, archivo o pregunta):** Parte E (pasos E.1 a E.5) y la descripción del PR #21, que redactó la IA y yo revisé y subí.
+- **Propósito (para qué lo necesitaba):** Me ayudaste como tutor a hacer las pruebas.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste como tutor a hacer las pruebas. El `:t` hace que el teléfono vaya aparte como dato.
+- **Evidencia de ejecución:** docs/evidencias/lab2/E7b_20261201T191605Z.txt y docs/evidencias/lab2/E6_20261201T191610Z.txt
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
