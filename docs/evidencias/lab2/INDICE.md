@@ -1,0 +1,7 @@
+# Índice de evidencias · Lab 2 · E020
+
+| ID | Qué demuestra | Archivo | Commit | Enlace (PR, ejecución del pipeline o Release) |
+|---|---|---|---|---|
+| E1 | Versiones del equipo | [E1_20261201T135013Z.txt](E1_20261201T135013Z.txt) | `9b2c93e` |  |
+| E2 | Push directo a main rechazado por el ruleset | [E2_20261201T135026Z.txt](E2_20261201T135026Z.txt) | `0c27954` |  |
+| E2b | Ruleset activo en el repositorio | [E2b_20261201T135041Z.txt](E2b_20261201T135041Z.txt) | `9b2c93e` |  |
