@@ -54,12 +54,8 @@ def test_historial_ordenado_y_con_estado(cliente):
     t09 = dia_laborable(hora=9)
     telefono = "+34600111222"
 
-    r11 = cliente.post(
-        "/citas", json=solicitud(telefono=telefono, inicio=t11.isoformat())
-    )
-    r09 = cliente.post(
-        "/citas", json=solicitud(telefono=telefono, inicio=t09.isoformat())
-    )
+    r11 = cliente.post("/citas", json=solicitud(telefono=telefono, inicio=t11.isoformat()))
+    r09 = cliente.post("/citas", json=solicitud(telefono=telefono, inicio=t09.isoformat()))
     assert r11.status_code == 201
     assert r09.status_code == 201
 
