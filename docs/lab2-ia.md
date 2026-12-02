@@ -167,7 +167,7 @@ He leído la política de uso de IA de la asignatura.
 - **Dónde lo usé (parte, archivo o pregunta):** Parte G (pasos G.1 a G.4). El código de dominio y `ReservarCita` lo transcribí del PDF de la guía; `CancelarCita` y `ConsultarHistorial` los escribí yo.
 - **Propósito (para qué lo necesitaba):** Le pedí que me ayudase con parte del código.
 - **Qué hace (con mis palabras; línea a línea si es corto):** `RelojSistema` es tan corto porque es una función que pasa la hora en ese momento. `actualizar` cambia el estado de la cita a cancelada.
-- **Evidencia de ejecución:** no aplica
+- **Evidencia de ejecución:** docs/evidencias/lab2/E9_20261202T130403Z.txt
 
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
