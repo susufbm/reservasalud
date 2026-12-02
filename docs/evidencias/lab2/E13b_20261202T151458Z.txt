@@ -1,0 +1,11 @@
+== EVIDENCIA E13b · alumno=E020 · repo=susufbm/reservasalud · rama=ci/gates-g0-g2 · commit=af7d63f · hora=2026-12-02T15:14:58Z
+== QUÉ DEMUESTRA: G1 y G2 en verde: cuatro checks superados
+== ORDEN: gh pr checks
+
+G1 · Build, estilo, arquitectura y pruebas	pass	42s	https://github.com/susufbm/reservasalud/actions/runs/46911298608/job/143567204361	
+G1 · SAST (Semgrep)	pass	31s	https://github.com/susufbm/reservasalud/actions/runs/46911298608/job/143567204321	
+G1 · SCA (Trivy)	pass	17s	https://github.com/susufbm/reservasalud/actions/runs/46911298608/job/143567204570	
+G2 · SonarQube Cloud (Sonar way)	pass	44s	https://github.com/susufbm/reservasalud/actions/runs/46911298608/job/143567733011	
+SonarCloud Code Analysis	pass	24s	https://sonarcloud.io/dashboard?id=susufbm_reservasalud&pullRequest=30	
+
+== CÓDIGO DE SALIDA: 0

@@ -1,0 +1,27 @@
+== EVIDENCIA E10b · alumno=E020 · repo=susufbm/reservasalud · rama=test/unitarias-dobles · commit=3c30426 · hora=2026-12-02T14:06:55Z
+== QUÉ DEMUESTRA: Pruebas unitarias en verde con Docker parado
+== ORDEN: bash -c docker ps --format "{{.Names}}"; pytest -m "not caracterizacion" -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/susu/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/susu/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0, platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 43 items / 33 deselected / 10 selected
+
+tests/unit/test_api.py::test_cancelar_cita_inexistente_devuelve_404 PASSED [ 10%]
+tests/unit/test_api.py::test_especialidad_desconocida_devuelve_422 PASSED [ 20%]
+tests/unit/test_casos_de_uso.py::test_reserva_asigna_primer_profesional_libre_y_notifica PASSED [ 30%]
+tests/unit/test_casos_de_uso.py::test_segunda_reserva_a_la_misma_hora_va_al_siguiente PASSED [ 40%]
+tests/unit/test_casos_de_uso.py::test_sin_profesionales_libres_lanza_sin_disponibilidad_y_no_notifica PASSED [ 50%]
+tests/unit/test_casos_de_uso.py::test_cancelar_con_24h_o_mas_se_permite[24h_y_1min] PASSED [ 60%]
+tests/unit/test_casos_de_uso.py::test_cancelar_con_24h_o_mas_se_permite[24h_exactas] PASSED [ 70%]
+tests/unit/test_casos_de_uso.py::test_cancelar_con_menos_de_24h_se_rechaza PASSED [ 80%]
+tests/unit/test_casos_de_uso.py::test_cancelar_cita_inexistente_lanza_cita_no_encontrada PASSED [ 90%]
+tests/unit/test_casos_de_uso.py::test_cancelar_cita_pasada_lanza_operacion_no_permitida PASSED [100%]
+
+====================== 10 passed, 33 deselected in 0.34s =======================
+
+== CÓDIGO DE SALIDA: 0

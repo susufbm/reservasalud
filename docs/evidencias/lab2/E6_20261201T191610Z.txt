@@ -1,0 +1,50 @@
+== EVIDENCIA E6 · alumno=E020 · repo=susufbm/reservasalud · rama=fix/inyeccion-historial · commit=4b8192a · hora=2026-12-01T19:16:10Z
+== QUÉ DEMUESTRA: Suite de caracterización completa en verde
+== ORDEN: pytest -m caracterizacion -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/susu/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/susu/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0, platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 33 items
+
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_con_antelacion_envia_sms PASSED [  3%]
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_dos_veces_devuelve_409 PASSED [  6%]
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_cita_inexistente_devuelve_404 PASSED [  9%]
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_libera_hueco_y_asigna_primer_profesional PASSED [ 12%]
+tests/caracterizacion/test_cancelar_historial.py::test_historial_ordenado_y_con_estado PASSED [ 15%]
+tests/caracterizacion/test_cancelar_historial.py::test_paciente_sin_citas_devuelve_lista_vacia PASSED [ 18%]
+tests/caracterizacion/test_cancelar_historial.py::test_especialidades_devuelve_catalogo_y_duraciones PASSED [ 21%]
+tests/caracterizacion/test_ejemplo_reservar.py::test_reservar_dermatologia_asigna_primer_profesional_y_envia_sms PASSED [ 24%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[07:30] PASSED [ 27%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[10:00] PASSED [ 30%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[20:00] PASSED [ 33%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[10:05] PASSED [ 36%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[07:45] PASSED [ 39%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[08:00] PASSED [ 42%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[08:15] PASSED [ 45%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[19:15] PASSED [ 48%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[19:30] PASSED [ 51%]
+tests/caracterizacion/test_horario.py::test_horario_y_tramos_de_15_minutos[19:45] PASSED [ 54%]
+tests/caracterizacion/test_horario.py::test_sabado_devuelve_422_sin_sms PASSED [ 57%]
+tests/caracterizacion/test_horario.py::test_cardiologia_19_30_fin PASSED [ 60%]
+tests/caracterizacion/test_reservar.py::test_cardiologia_dura_45_minutos PASSED [ 63%]
+tests/caracterizacion/test_reservar.py::test_hora_ocupada_asigna_siguiente_profesional PASSED [ 66%]
+tests/caracterizacion/test_reservar.py::test_todos_ocupados_devuelve_409 PASSED [ 69%]
+tests/caracterizacion/test_reservar.py::test_telefono_con_espacios_se_normaliza PASSED [ 72%]
+tests/caracterizacion/test_reservar.py::test_texto_exacto_del_sms PASSED [ 75%]
+tests/caracterizacion/test_reservar.py::test_datos_no_validos_devuelven_422_sin_sms[cambios0-Especialidad desconocida] PASSED [ 78%]
+tests/caracterizacion/test_reservar.py::test_datos_no_validos_devuelven_422_sin_sms[cambios1-Faltan datos del paciente] PASSED [ 81%]
+tests/caracterizacion/test_reservar.py::test_datos_no_validos_devuelven_422_sin_sms[cambios2-Tel\xe9fono no v\xe1lido] PASSED [ 84%]
+tests/caracterizacion/test_reservar.py::test_datos_no_validos_devuelven_422_sin_sms[cambios3-Tel\xe9fono no v\xe1lido] PASSED [ 87%]
+tests/caracterizacion/test_reservar.py::test_datos_no_validos_devuelven_422_sin_sms[cambios4-Fecha no v\xe1lida] PASSED [ 90%]
+tests/caracterizacion/test_reservar.py::test_datos_no_validos_devuelven_422_sin_sms[cambios5-No se puede reservar en el pasado] PASSED [ 93%]
+tests/caracterizacion/test_reservar.py::test_cardiologia_10_00_y_10_15 PASSED [ 96%]
+tests/caracterizacion/test_seguridad.py::test_historial_no_es_vulnerable_a_inyeccion_sql PASSED [100%]
+
+============================== 33 passed in 4.02s ==============================
+
+== CÓDIGO DE SALIDA: 0
