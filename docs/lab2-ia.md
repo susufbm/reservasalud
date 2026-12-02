@@ -187,7 +187,7 @@ He leído la política de uso de IA de la asignatura.
       ponem a evidencia
 
 - **Código recibido (el fragmento, o la ruta del archivo donde está):** en tests/unit/test_casos_de_uso.py, las pruebas `test_sin_profesionales_libres_lanza_sin_disponibilidad_y_no_notifica`, `test_cancelar_cita_inexistente_lanza_cita_no_encontrada`, `test_cancelar_cita_pasada_lanza_operacion_no_permitida`, `test_cancelar_con_24h_o_mas_se_permite` y `test_cancelar_con_menos_de_24h_se_rechaza`; el archivo tests/unit/test_api.py
-- **Dónde lo usé (parte, archivo o pregunta):** Parte G (pasos G.5 a G.8) y la descripción del PR #27, que redactó la IA y yo revisé y subí. src/citas_api/api/app.py, src/citas_api/main.py, tests/unit/dobles.py y las dos primeras pruebas de test_casos_de_uso.py son de la guía.
+- **Dónde lo usé (parte, archivo o pregunta):** Parte G (pasos G.5 a G.8) y las descripciones del PR #27 y del PR de las pruebas unitarias, que redactó la IA y yo revisé y subí. src/citas_api/api/app.py, src/citas_api/main.py, tests/unit/dobles.py y las dos primeras pruebas de test_casos_de_uso.py son de la guía.
 - **Propósito (para qué lo necesitaba):** Me ayudaste como tutor con las pruebas.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Hay 2 SMS porque solo salieron bien dos reservas. La prueba de 24 h exactas existe porque antes el signo de menos hacía que un caso estuviese mal. `test_api.py` enchufa los dobles en la web en vez de PostgreSQL y Mailpit, y comprueba que devuelve 404 y 422.
 - **Evidencia de ejecución:** docs/evidencias/lab2/E10b_20261202T140655Z.txt
