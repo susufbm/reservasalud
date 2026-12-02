@@ -192,6 +192,23 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Hay 2 SMS porque solo salieron bien dos reservas. La prueba de 24 h exactas existe porque antes el signo de menos hacía que un caso estuviese mal. `test_api.py` enchufa los dobles en la web en vez de PostgreSQL y Mailpit, y comprueba que devuelve 404 y 422.
 - **Evidencia de ejecución:** docs/evidencias/lab2/E10b_20261202T140655Z.txt
 
+## Entrada 12
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      recuefad ponerme las evbidencias y yo l;as escribo con mis palabaras que no se olvice vamos con prisa rapidfo rapiod lo que no me necesites hazlo tu y vamos a ello
+
+      E11a guardada con 2 broken, vamos con la siguiente
+
+      ponme las evidencias y yo lo escribo
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica (la configuración de import-linter en pyproject.toml es de la guía)
+- **Dónde lo usé (parte, archivo o pregunta):** Parte G (paso G.2) y Parte H (pasos H.1 a H.3), y la descripción del PR de import-linter, que redactó la IA y yo revisé y subí.
+- **Propósito (para qué lo necesitaba):** Me ayudaste como tutor con la arquitectura.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste como tutor con la arquitectura.
+- **Evidencia de ejecución:** no aplica
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
