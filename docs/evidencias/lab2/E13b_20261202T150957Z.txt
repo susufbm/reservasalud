@@ -1,0 +1,7 @@
+== EVIDENCIA E13b · alumno=E020 · repo=susufbm/reservasalud · rama=ci/gates-g0-g2 · commit=6660df3 · hora=2026-12-02T15:09:57Z
+== QUÉ DEMUESTRA: G1 y G2 en verde: cuatro checks superados
+== ORDEN: gh pr checks
+
+no checks reported on the 'ci/gates-g0-g2' branch
+
+== CÓDIGO DE SALIDA: 1
