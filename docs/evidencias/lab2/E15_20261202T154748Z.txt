@@ -1,0 +1,7 @@
+== EVIDENCIA E15 · alumno=E020 · repo=susufbm/reservasalud · rama=main · commit=8c5b70b · hora=2026-12-02T15:47:48Z
+== QUÉ DEMUESTRA: Release v1.0.0 con notas y paquete de evidencias
+== ORDEN: gh release view v1.0.0 --json tagName,url,assets
+
+{"assets":[{"apiUrl":"https://api.github.com/repos/susufbm/reservasalud/releases/assets/822928944","contentType":"application/x-gtar","createdAt":"2026-12-02T15:47:47Z","downloadCount":0,"id":"RA_kwDOWB3ies4xDOYw","label":"","name":"evidencias-lab2-E020.tar.gz","size":11809,"state":"uploaded","updatedAt":"2026-12-02T15:47:48Z","url":"https://github.com/susufbm/reservasalud/releases/download/v1.0.0/evidencias-lab2-E020.tar.gz"},{"apiUrl":"https://api.github.com/repos/susufbm/reservasalud/releases/assets/822928958","contentType":"application/octet-stream","createdAt":"2026-12-02T15:47:48Z","downloadCount":0,"id":"RA_kwDOWB3ies4xDOY-","label":"","name":"evidencias-lab2-E020.tar.gz.sha256","size":94,"state":"uploaded","updatedAt":"2026-12-02T15:47:48Z","url":"https://github.com/susufbm/reservasalud/releases/download/v1.0.0/evidencias-lab2-E020.tar.gz.sha256"}],"tagName":"v1.0.0","url":"https://github.com/susufbm/reservasalud/releases/tag/v1.0.0"}
+
+== CÓDIGO DE SALIDA: 0
