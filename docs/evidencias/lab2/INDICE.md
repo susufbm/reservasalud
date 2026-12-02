@@ -24,3 +24,4 @@
 | E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261202T152328Z.txt](E14a_20261202T152328Z.txt) | `048d40b` |  |
 | E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261202T152840Z.txt](E14b_20261202T152840Z.txt) | `8723f0d` |  |
 | E14c | G3: estado del PR sin aprobación | [E14c_20261202T152840Z.txt](E14c_20261202T152840Z.txt) | `8723f0d` |  |
+| E15 | Release v1.0.0 con notas y paquete de evidencias | [E15_20261202T154748Z.txt](E15_20261202T154748Z.txt) | `8c5b70b` |  |
