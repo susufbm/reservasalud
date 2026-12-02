@@ -122,6 +122,38 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste como tutor a hacer las pruebas. El `:t` hace que el teléfono vaya aparte como dato.
 - **Evidencia de ejecución:** docs/evidencias/lab2/E7b_20261201T191605Z.txt y docs/evidencias/lab2/E6_20261201T191610Z.txt
 
+## Entrada 8
+
+- **Herramienta:** Gemini
+- **Prompt (literal, copiado tal cual):**
+
+      Actúa como revisor senior de código Python. Revisa este archivo como si fuera un Pull Request.
+      Para cada problema indica: línea, principio o regla que incumple, gravedad (alta, media, baja)
+      y una propuesta concreta de cambio. Incluye diseño (SOLID), seguridad, pruebas y estilo.
+
+  (seguido del contenido de src/citas_api/servicio_citas.py)
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica (la revisión completa está en docs/evidencias/lab2/E8_revision-ia.md)
+- **Dónde lo usé (parte, archivo o pregunta):** Paso F.2 y F.3 (docs/revision-estructural.md)
+- **Propósito (para qué lo necesitaba):** La usé para que me revisara el código como un revisor.
+- **Qué hace (con mis palabras; línea a línea si es corto):** La usé para que me revisara el código como un revisor.
+- **Evidencia de ejecución:** docs/evidencias/lab2/E8_revision-ia.md
+
+## Entrada 9
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      pasamelo tu como en loas anteirores me pones la evidencia y yo lo mirok
+
+      ponme la evidencia se te esta olvidando
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica
+- **Dónde lo usé (parte, archivo o pregunta):** Parte F (pasos F.1 a F.3)
+- **Propósito (para qué lo necesitaba):** Me ayudaste como tutor a revisar el código.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste como tutor a revisar el código.
+- **Evidencia de ejecución:** no aplica
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
