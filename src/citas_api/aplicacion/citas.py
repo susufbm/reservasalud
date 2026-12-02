@@ -32,7 +32,6 @@ class ReservarCita:
         raise SinDisponibilidad("No hay profesionales libres")
 
 
-
 class CancelarCita:
     def __init__(self, repo: RepositorioCitas, notificador: Notificador, reloj: Reloj):
         self._repo = repo

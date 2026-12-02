@@ -1,5 +1,7 @@
 from datetime import timedelta
+
 import pytest
+
 from tests.caracterizacion.conftest import dia_laborable, solicitud
 
 
@@ -26,6 +28,7 @@ def test_horario_y_tramos_de_15_minutos(cliente, hora, minuto, codigo):
 
     assert r.status_code == codigo
 
+
 def test_sabado_devuelve_422_sin_sms(cliente, buzon_sms):
     d = dia_laborable(dias_vista=14)
     sabado = d + timedelta(days=5 - d.weekday())
@@ -36,6 +39,7 @@ def test_sabado_devuelve_422_sin_sms(cliente, buzon_sms):
     assert r.json() == {"detail": "La consulta no abre en fin de semana"}
     assert buzon_sms.mensajes() == []
 
+
 def test_cardiologia_19_30_fin(cliente):
     inicio = dia_laborable(hora=19, minuto=30)
 
@@ -45,4 +49,3 @@ def test_cardiologia_19_30_fin(cliente):
 
     assert r.status_code == 201
     assert r.json()["fin"] == inicio.replace(hour=20, minute=15).isoformat()
-
