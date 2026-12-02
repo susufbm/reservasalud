@@ -78,10 +78,10 @@ Pirámide: muchas unitarias abajo y pocas de integración, porque son rápidas.
 
 | Gate | Criterio | Herramienta | Umbral | Acción | Responsable | Evidencia | Estado |
 |---|---|---|---|---|---|---|---|
-| G0 | Antes de cada commit: estilo, secretos y arquitectura | pre-commit con Ruff, Gitleaks e import-linter | 0 errores de estilo (Ruff), 0 secretos y 0 fallos de arquitectura (import-linter) | Hard | Yo (el autor) | La salida del pre-commit en la terminal | En implantación (Lab 2) |
-| G1 | En cada PR: build, pruebas, SAST y SCA | GitHub Actions con pytest, Semgrep y Trivy | 0 tests fallidos en pytest y 0 vulnerabilidades críticas o altas en Semgrep y Trivy | Hard | Yo (el autor) | El pipeline en verde en GitHub Actions | En implantación (Lab 2) |
-| G2 | Calidad del código nuevo («Clean as You Code») | SonarQube Cloud con «Sonar way» | 0 bugs o vulnerabilidades nuevas en SonarQube | Soft al principio para no bloquear y luego hard | Yo (el autor) | El panel de SonarQube en el PR | En implantación (Lab 2) |
-| G3 | Una aprobación de un propietario del código | CODEOWNERS y ruleset de GitHub | Mínimo 1 aprobación de un CODEOWNER | Hard (bloqueado por el ruleset de GitHub) | El revisor | La aprobación registrada en el PR | En implantación (Lab 2) |
+| G0 | Antes de cada commit: estilo, secretos y arquitectura | pre-commit con Ruff, Gitleaks e import-linter | 0 errores de estilo (Ruff), 0 secretos y 0 fallos de arquitectura (import-linter) | Hard | Yo (el autor) | La salida del pre-commit en la terminal | Implantado: `.pre-commit-config.yaml` (E12a, E12b) |
+| G1 | En cada PR: build, pruebas, SAST y SCA | GitHub Actions con pytest, Semgrep y Trivy | 0 tests fallidos en pytest y 0 vulnerabilidades críticas o altas en Semgrep y Trivy | Hard | Yo (el autor) | El pipeline en verde en GitHub Actions | Implantado: checks «G1 · Build, estilo, arquitectura y pruebas», «G1 · SAST (Semgrep)» y «G1 · SCA (Trivy)» (E13a, E13b, E14a) |
+| G2 | Calidad del código nuevo («Clean as You Code») | SonarQube Cloud con «Sonar way» | 0 bugs o vulnerabilidades nuevas en SonarQube | Soft al principio para no bloquear y luego hard | Yo (el autor) | El panel de SonarQube en el PR | Implantado: check «G2 · SonarQube Cloud (Sonar way)» (E13b) |
+| G3 | Una aprobación de un propietario del código | CODEOWNERS y ruleset de GitHub | Mínimo 1 aprobación de un CODEOWNER | Hard (bloqueado por el ruleset de GitHub) | El revisor | La aprobación registrada en el PR | Implantado: `.github/CODEOWNERS` y ruleset «main protegida» (E14b, E14c) |
 | G4 | Antes de desplegar en Kubernetes | Se define en el Lab 4 | 0 fallos graves de seguridad en la imagen y que arranque bien | Hard antes de subirlo a Kubernetes | Yo (el autor) | El informe del escaneo de la imagen | Planificado (Lab 4) |
 | G5 | Calidad de las pruebas | Se define en el Lab 3 | Llegar a la cobertura mínima de pruebas (por ejemplo, 80 %) y que detecten si alguien rompe algo en el código | Hard | Yo (el autor) | El informe de cobertura de los tests | Planificado (Lab 3) |
 | G6 | Al sacar una versión en producción | Se define en el Lab 5 | Que la web responda en menos de 500 ms (RC-5) y sin errores nuevos al sacar la versión | Hard (vuelta atrás si falla) | Yo (el autor) | La gráfica de tiempos y errores en producción | Planificado (Lab 5) |
@@ -102,16 +102,16 @@ Pirámide: muchas unitarias abajo y pocas de integración, porque son rápidas.
 
 | Medida | Línea base (Lab 2, Parte C) | v1.0.0 (Parte J) |
 |---|---|---|
-| Líneas de código | 622 | |
-| Deuda técnica | 36 min | |
-| Ratio de deuda técnica | 0,2 % (A) | |
-| Issues de seguridad | 9 (seguridad E) | |
-| Security Hotspots | 0 | |
-| Duplicaciones | 0,0 % | |
-| V(G) de `reservar` / `cancelar` | 13 / 5 | |
-| Hotspot (cambios × V(G)) de servicio_citas.py | 240 | |
-| Bus factor de servicio_citas.py | 80 % de una persona | |
-| Pruebas automáticas | 1 (ejemplo) | |
+| Líneas de código | 622 | 385 |
+| Deuda técnica | 36 min | 0 min |
+| Ratio de deuda técnica | 0,2 % (A) | 0,0 % (A) |
+| Issues de seguridad | 9 (seguridad E) | 0 (seguridad A) |
+| Security Hotspots | 0 | 0 |
+| Duplicaciones | 0,0 % | 0,0 % |
+| V(G) de `reservar` / `cancelar` | 13 / 5 | V(G) máxima 8 (Ruff); `reservar` ya no existe |
+| Hotspot (cambios × V(G)) de servicio_citas.py | 240 | Ya no existe (G.6) |
+| Bus factor de servicio_citas.py | 80 % de una persona | Ya no existe (G.6) |
+| Pruebas automáticas | 1 (ejemplo) | 43 (33 de caracterización y 10 unitarias), cobertura 99,3 % |
 
 ## 13. Riesgos  ·  Lab 2
 
