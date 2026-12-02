@@ -13,3 +13,5 @@
 | E6 | Suite de caracterización completa en verde | [E6_20261201T191610Z.txt](E6_20261201T191610Z.txt) | `4b8192a` |  |
 | E8 | Revisión de servicio_citas.py hecha por Gemini (chat), sin retocar | [E8_revision-ia.md](E8_revision-ia.md) | `0e9ba47` |  |
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261202T130403Z.txt](E9_20261202T130403Z.txt) | `2e4133a` |  |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261202T140624Z.txt](E10a_20261202T140624Z.txt) | `3c30426` |  |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261202T140655Z.txt](E10b_20261202T140655Z.txt) | `3c30426` |  |

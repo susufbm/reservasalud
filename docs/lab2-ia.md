@@ -169,6 +169,29 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** `RelojSistema` es tan corto porque es una función que pasa la hora en ese momento. `actualizar` cambia el estado de la cita a cancelada.
 - **Evidencia de ejecución:** docs/evidencias/lab2/E9_20261202T130403Z.txt
 
+## Entrada 11
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      33 passed, commit hecho, vamos con la G.6
+
+      PR creado, vamos con la G.7
+
+      rellename los huecos
+
+      abreme el archivo que loo vea
+
+      5 passed, vamos con la siguiente
+
+      ponem a evidencia
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** en tests/unit/test_casos_de_uso.py, las pruebas `test_sin_profesionales_libres_lanza_sin_disponibilidad_y_no_notifica`, `test_cancelar_cita_inexistente_lanza_cita_no_encontrada`, `test_cancelar_cita_pasada_lanza_operacion_no_permitida`, `test_cancelar_con_24h_o_mas_se_permite` y `test_cancelar_con_menos_de_24h_se_rechaza`; el archivo tests/unit/test_api.py
+- **Dónde lo usé (parte, archivo o pregunta):** Parte G (pasos G.5 a G.8) y las descripciones del PR #27 y del PR de las pruebas unitarias, que redactó la IA y yo revisé y subí. src/citas_api/api/app.py, src/citas_api/main.py, tests/unit/dobles.py y las dos primeras pruebas de test_casos_de_uso.py son de la guía.
+- **Propósito (para qué lo necesitaba):** Me ayudaste como tutor con las pruebas.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Hay 2 SMS porque solo salieron bien dos reservas. La prueba de 24 h exactas existe porque antes el signo de menos hacía que un caso estuviese mal. `test_api.py` enchufa los dobles en la web en vez de PostgreSQL y Mailpit, y comprueba que devuelve 404 y 422.
+- **Evidencia de ejecución:** docs/evidencias/lab2/E10b_20261202T140655Z.txt
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
