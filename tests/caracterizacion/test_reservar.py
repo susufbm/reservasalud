@@ -59,8 +59,7 @@ def test_texto_exacto_del_sms(cliente, buzon_sms):
     assert r.status_code == 201
     sms = buzon_sms.mensajes()
     assert (
-        sms[0]["texto"]
-            == f"ReservaSalud: cita de dermatologia el {inicio.strftime('%d/%m/%Y')}"
+        sms[0]["texto"] == f"ReservaSalud: cita de dermatologia el {inicio.strftime('%d/%m/%Y')}"
         " a las 10:00 con Dr. Pablo Santos. Ref. 1"
     )
 
