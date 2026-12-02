@@ -209,6 +209,27 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace (con mis palabras; línea a línea si es corto):** Me ayudaste como tutor con la arquitectura.
 - **Evidencia de ejecución:** no aplica
 
+## Entrada 13
+
+- **Herramienta:** Claude (Claude Code, aplicación de escritorio)
+- **Prompt (literal, copiado tal cual):**
+
+      #29 fusionado, pre-commit todo Passed
+
+      ponme las evidencias y yo lo escribo
+
+      hazlo tu dewsde mi navegador el punto 2 me refiero
+
+      cuanto nso queda
+
+      eso lo puedes escribir tu con mis palabras
+
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica (la regla .semgrep/reservasalud.yml y los archivos de plantillas/ son de la guía). La IA cambió la regla «main protegida» del repositorio con `gh api` (1 aprobación, Code Owners y los 4 checks obligatorios).
+- **Dónde lo usé (parte, archivo o pregunta):** Parte I (pasos I.1 a I.6): ruleset de main (Paso I.5). Paso J.1: la IA rellenó la columna «Estado» de G0 a G3 (§7) y la columna v1.0.0 (§12) de docs/quality/PLAN-ACS.md con los datos medidos (Ruff, pytest y SonarQube).
+- **Propósito (para qué lo necesitaba):** Me ayudaste como tutor con los gates.
+- **Qué hace (con mis palabras; línea a línea si es corto):** Las políticas prohíben el merge, así que no se puede, y en el otro se necesita aprobación de una review, así que está bloqueado.
+- **Evidencia de ejecución:** docs/evidencias/lab2/E14c_20261202T152840Z.txt
+
 <!--
 Si usáis IA: borrad la línea «No he usado IA.» y copiad el bloque de abajo una vez por cada uso,
 numerando las entradas (## Entrada 1, ## Entrada 2…). La entrada de ejemplo sin tocar no cuenta.
