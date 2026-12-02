@@ -173,6 +173,12 @@ Porque así tenemos trazabilidad y aprendemos cómo arreglar el error.
 
 ## Sesión 3 (Partes G y H)
 
+### G.2 · Puertos
+
+✎ ¿Qué tres «flechas rojas» de vuestro mapa de la Parte B se han convertido en puertos? ¿Por qué el reloj es un puerto y no una simple llamada a `datetime.now()`?
+
+La base de datos → `RepositorioCitas`, el SMTP → `Notificador` y el reloj → `Reloj`. El reloj es un puerto porque así es modular e independiente de lo externo.
+
 ### G.8 · Tiempo y determinismo de la suite
 
 ✎ Vuestros valores medidos, el cálculo completo y la respuesta del paso 6
@@ -187,5 +193,11 @@ Valores medidos (E10a): tc = 78,3 ms por prueba de caracterización y tu = 1,6 m
 | Comprobación | 8,45 está entre 1 y tc / tu = 48,9 |
 
 Sí, lo cumple por la E10b, y es determinista por el RelojFijo.
+
+### H.2 · Prueba de fuego de los contratos
+
+✎ ¿Por qué se rompe también el contrato de los casos de uso si no habéis tocado `aplicacion/`? ¿Qué os dice eso sobre las dependencias transitivas?
+
+Se rompe por la cadena de imports.
 
 ## Sesión 4 (Partes I y J)
