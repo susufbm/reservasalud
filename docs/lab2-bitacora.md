@@ -207,3 +207,4 @@ Se rompe por la cadena de imports.
 ✎ ¿Qué ventaja tiene Trivy en el pipeline frente a Dependabot, y qué ventaja tiene Dependabot frente a Trivy?
 
 Trivy revisa el código justo cuando alguien abre un PR o sube cambios a main, mientras que Dependabot vigila el proyecto siempre aunque nadie toque el código.
+Prueba de fuego de G3: no fusionar.
