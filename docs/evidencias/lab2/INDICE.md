@@ -19,3 +19,5 @@
 | E11a | Prueba de fuego: dos contratos rotos | [E11a_20261202T143856Z.txt](E11a_20261202T143856Z.txt) | `4c086bd` |  |
 | E13a | G1 en rojo: Trivy bloquea la CVE de python-multipart | [E13a_20261202T145341Z.txt](E13a_20261202T145341Z.txt) | `795bc24` | https://github.com/susufbm/reservasalud/actions/runs/46907156931 |
 | E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261202T151458Z.txt](E13b_20261202T151458Z.txt) | `af7d63f` |  |
+| E12a | G0: Gitleaks bloquea un secreto | [E12a_20261202T151924Z.txt](E12a_20261202T151924Z.txt) | `571304a` |  |
+| E12b | G0: import-linter bloquea un import prohibido | [E12b_20261202T151929Z.txt](E12b_20261202T151929Z.txt) | `571304a` |  |
