@@ -173,4 +173,19 @@ Porque así tenemos trazabilidad y aprendemos cómo arreglar el error.
 
 ## Sesión 3 (Partes G y H)
 
+### G.8 · Tiempo y determinismo de la suite
+
+✎ Vuestros valores medidos, el cálculo completo y la respuesta del paso 6
+
+Valores medidos (E10a): tc = 78,3 ms por prueba de caracterización y tu = 1,6 ms por prueba unitaria. N = 400 pruebas y f = 0,9.
+
+| Paso | Cálculo |
+|---|---|
+| T_todas = N × tc | 400 × 78,3 ms = 31 320 ms = 31,32 s |
+| T_pirámide = f × N × tu + (1 − f) × N × tc | 0,9 × 400 × 1,6 ms + 0,1 × 400 × 78,3 ms = 576 ms + 3 132 ms = 3 708 ms = 3,7 s |
+| Cociente | 31,32 / 3,708 = 8,45 |
+| Comprobación | 8,45 está entre 1 y tc / tu = 48,9 |
+
+Sí, lo cumple por la E10b, y es determinista por el RelojFijo.
+
 ## Sesión 4 (Partes I y J)
